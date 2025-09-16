@@ -1,0 +1,26 @@
+[
+  {
+    "hotel": "Hotel Centro MX",
+    "direccion": "Av. Principal 123",
+    "ciudad": "Poza Rica de Hidalgo, Veracruz, Mexico",
+    "codigoPostal": "93260",
+    "lat": 20.5355,
+    "lon": -97.4591
+  },
+  {
+    "hotel": "Hotel Reforma CDMX",
+    "direccion": "Paseo de la Reforma 200",
+    "ciudad": "Ciudad de M\u00e9xico, Mexico",
+    "codigoPostal": "06600",
+    "lat": 19.4326,
+    "lon": -99.1332
+  },
+  {
+    "hotel": "Hotel Mal Ubicado",
+    "direccion": "Calle Falsa 123",
+    "ciudad": "Puebla de Zaragoza, Puebla, Mexico",
+    "codigoPostal": "72000",
+    "lat": 19.4326,
+    "lon": -99.1332
+  }
+]
